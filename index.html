@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Modern</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- PROFILE MAHASISWA -->
+        <div class="profile">
+            <h2>Profile Mahasiswa</h2>
+
+            <p><b>Nama :</b> NAJMULFALAH</p>
+            <p><b>NIM :</b> 231011450280</p>
+            <p><b>Kelas :</b> 05 TPLE 006</p>
+            <p><b>Dosen :</b> FAJAR AGUNG NUGROHO S.Kom, M.Kom</p>
+        </div>
+
+        <!-- KALKULATOR -->
+        <div class="calculator">
+
+            <div class="top">
+                <h2>Kalkulator</h2>
+
+                <button id="modeBtn" onclick="toggleMode()">
+                    🌙
+                </button>
+            </div>
+
+            <input type="text" id="display" readonly>
+
+            <div class="buttons">
+
+                <button class="clear" onclick="clearDisplay()">C</button>
+                <button onclick="hapusSatu()">⌫</button>
+                <button class="operator" onclick="tambahNilai('/')">÷</button>
+                <button class="operator" onclick="tambahNilai('*')">×</button>
+
+                <button onclick="tambahNilai('7')">7</button>
+                <button onclick="tambahNilai('8')">8</button>
+                <button onclick="tambahNilai('9')">9</button>
+                <button class="operator" onclick="tambahNilai('-')">−</button>
+
+                <button onclick="tambahNilai('4')">4</button>
+                <button onclick="tambahNilai('5')">5</button>
+                <button onclick="tambahNilai('6')">6</button>
+                <button class="operator" onclick="tambahNilai('+')">+</button>
+
+                <button onclick="tambahNilai('1')">1</button>
+                <button onclick="tambahNilai('2')">2</button>
+                <button onclick="tambahNilai('3')">3</button>
+                <button class="equal" onclick="hitung()">=</button>
+
+                <button class="zero" onclick="tambahNilai('0')">0</button>
+                <button onclick="tambahNilai('.')">.</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
